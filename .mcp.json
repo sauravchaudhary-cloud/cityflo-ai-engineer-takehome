@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cityflo-lateness": {
+      "command": "uv",
+      "args": ["run", "--script", "server.py"]
+    }
+  }
+}
